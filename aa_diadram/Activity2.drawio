@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="wPRjerbtTJZDqNtgAYeI">
+    <mxGraphModel dx="1858" dy="2210" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-41" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="385" y="-1020" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-42" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-41" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Авторизация/Регистрация" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-950" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-44" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-43" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Открытие раздела поиск" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-870" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-49" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-48" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Загрузка профиля пользователя" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-790" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-51" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-50" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-57" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Профиль заполнен?" vertex="1">
+          <mxGeometry height="60" width="105" x="347.5" y="-710" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-58" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Нет">
+          <mxGeometry relative="1" x="-0.6" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="452.5" y="-680" as="sourcePoint" />
+            <mxPoint x="515" y="-680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-59" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-57" style="edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=top;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Да">
+          <mxGeometry relative="1" x="-0.6" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="400" y="-600" />
+            </Array>
+            <mxPoint x="400" y="-600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Предложить заполнить предметы, цели и слоты" vertex="1">
+          <mxGeometry height="40" width="140" x="515" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-61" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-60" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="p2bBWXNwmqiiErSo1lc_-50" value="">
+          <mxGeometry relative="1" x="-0.7641" as="geometry">
+            <mxPoint x="645" y="-720" as="sourcePoint" />
+            <mxPoint x="465" y="-770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Запуск алгоритма подбора" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-600" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-63" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-62" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Расчет процента совпадения" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-65" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-64" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Сортировка кандидатов" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-440" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-67" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-66" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Отображение результатов" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-360" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-69" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-68" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Выбор кандидата и отправка запроса" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-71" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-70" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-72" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="385" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-73" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="Конец" vertex="1">
+          <mxGeometry height="26" width="80" x="360" y="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-74" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="Начало" vertex="1">
+          <mxGeometry height="26" width="80" x="360" y="-1040" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-77" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="Activity diagram" vertex="1">
+          <mxGeometry height="26" width="80" x="360" y="-1100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
